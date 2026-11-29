@@ -81,7 +81,7 @@
 - [週末去有樂町吃遍東京 下週辦事記得避開週一](https://mata-japan.pages.dev/articles/weekend-column-2026-11-20/)：三連休的活動和採買排在週末，勤労感謝の日讓下週一的窗口休息，要辦的手續和 Japan Cup 的票都得提前安排。（AYAKA・生活情報）
 
 - [永住審查換了新算法，申請前把這幾項對完再送件](https://mata-japan.pages.dev/articles/eiju-shinsa-checklist/)：收入改跟同人數日本家庭的平均比，年金預估和日語 B1 也進了考量，送件日期不同，落到的規則就不同。（YU・生活情報）
-- [離開日本前別漏掉年金那筆錢，最多只算五年分](https://mata-japan.pages.dev/articles/nenkin-dattai-ichijikin/)：國民年金最多退 537,600 日圓，厚生年金另外算，條件要全部對上，離境兩年內沒寄出就沒了。（YU・生活情報）
+- [離開日本後，繳過的年金能退多少？脫退一時金的 2 年申請期限](https://mata-japan.pages.dev/articles/nenkin-dattai-ichijikin/)：脫退一時金目前最多按 60 個月計算。國民年金 60 個月以上、最後繳費月在 2026 年度是 537,600 日圓，厚生年金分要先扣 20.42% 的稅，領了之後以前的加入期間全部歸零。（YU・生活情報）
 - [手續卡在死循環的時候，四谷有一棟樓可以免費問](https://mata-japan.pages.dev/articles/gaikokujin-sodan-fresc/)：東京入管的在留相談在 FRESC 外国人在留支援中心，免費，可匿名，口譯也免費，面談和線上都能預約。（YU・生活情報）
 - [秩父夜祭在平日舉行，12 月 3 日晚上有四千發煙火](https://mata-japan.pages.dev/articles/chichibu-yomatsuri-2026/)：山車爬上糰子坂、煙火在羊山公園升空，白天去逛秩父絹市，晚上冷得站不住也要把手套戴好。（AYAKA・期間活動）
 - [在日本買電器，標價之外還有點數和一句話的空間](https://mata-japan.pages.dev/articles/denki-kakaku-negotiation/)：能不能談各家店不一樣，點數還元的算法倒是寫在官方頁上，照著算就不會糊塗。（AYAKA・吃與買）
@@ -122,6 +122,9 @@
 - [從語言學校到日本正職，換工作簽證看的是學歷或職歷](https://mata-japan.pages.dev/articles/language-school-to-career-japan/)：語校的畢業證明本身不夠換工作簽證，多數人要先拿到大學學位或專門士，再把在留資格從留學換成工作簽證（技術・人文知識・國際業務）；畢業後找不到工作，符合條件的人還有一年的就職活動簽證可以接。（YU・華人在日本）
 - [東京租一間 2LDK，12 萬跟 42 萬的差別不只是地段](https://mata-japan.pages.dev/articles/tokyo-2ldk-rent-guide/)：23 區 2LDK 中位數 21.6 萬日圓，足立區 12.5 萬、港區 42 萬，二子玉川 28.2 萬，如果兩人月花 35 到 40 萬而且包含房租，房租就佔七到八成，簽約前初期費用還要再準備 4 到 6 個月。（YU・住）
 - [便利商店的聖誕蛋糕，セブンの早割只到 11 月 30 日晚上](https://mata-japan.pages.dev/articles/christmas-cake-2026-convenience/)：セブン 7NOW 預約 10% 折扣到 11 月 30 日 23 點 59 分，ファミマ 400 日圓折扣到 12 月 1 日早上 9 點，ローソン門市 200 日圓折扣到 12 月 1 日傍晚 6 點，取貨是 12 月 19 日到 25 日，ファミマ從 12 月 20 日開始。（AYAKA・吃與買）
+
+- [收到不在票怎麼辦？日本三大宅配的保管期限與置き配設定](https://mata-japan.pages.dev/articles/takuhaibin-okiha/)：ヤマト保管 7 天、佐川 8 天、日本郵便 7 天，包裹依約放到指定地點就算送達，之後不見了原則上不賠。（YU・生活情報）
+- [給料日那天晚上，一個人吃點好的也不用花大錢](https://mata-japan.pages.dev/articles/kyuryobi-solo-night/)：25 日是最常見的發薪日，便利店含稅 400 日圓上下的甜點、一個人一台烤爐的燒肉，都是下班就能去的地方。（AYAKA・吃與買）
 
 ## 聯絡
 
