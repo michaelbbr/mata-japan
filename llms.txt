@@ -46,13 +46,13 @@
 - [故鄉納稅拖到年底才弄，12 月 31 日沒付清就變明年的額度](https://mata-japan.pages.dev/articles/furusato-nozei/)：2026 年的額度只認 12 月 31 日前付清的捐款，ワンストップ特例申請書隔年 1 月 10 日必著。（YU・生活情報）
 - [舊家具想趕在年內丟掉，粗大垃圾 12 月就要約了](https://mata-japan.pages.dev/articles/sodai-gomi/)：受付中心 12 月 29 日到 1 月 3 日休息，年內收件的名額 12 月就很滿。（YU・住）
 - [2026 東京・首都圈冬季活動總整理：聖誕市集、燈飾和期間限定，一頁先看日期](https://mata-japan.pages.dev/articles/winter-events-2026/)：首都圈冬季限定活動彙整，聖誕市集、燈飾、福袋，照結束日期排序。（AYAKA・期間活動）
-- [目黑川的冬之櫻 12 月 4 日點燈，兩岸 2.2 公里都是粉紅色的](https://mata-japan.pages.dev/articles/megurogawa-lights/)：目黒川みんなのイルミネーション2026，2026 年 12 月 4 日到 2027 年 1 月 31 日，約 41 萬球，免費。（AYAKA・期間活動）
+- [目黑川的冬之櫻 12 月 4 日點燈，兩岸 2.2 公里都是粉紅色的](https://mata-japan.pages.dev/articles/megurogawa-lights/)：目黒川みんなのイルミネーション2026，59 天、約 41 萬球，電力來自回收食用油製成的生質柴油。（AYAKA・期間活動）
 
 - [東京 9 平方公尺的房間，住進去才知道什麼叫剛剛好](https://mata-japan.pages.dev/articles/tiny-apartment/)：廣告面積是壁芯，實際可用看內法，9 平方公尺級老物件租金可以壓到 4 萬日圓上下。（YU・住）
 - [年末調整表格收到先別急著交，這幾項填錯會很麻煩](https://mata-japan.pages.dev/articles/nenmatsu-chosei/)：令和 8 年分基礎控除 62 萬到 104 萬日圓，副業看所得不看營收，醫療費控除要自己確定申告。（YU・工作）
 - [通勤電車上沒人講話，規矩都寫在大家的動作裡](https://mata-japan.pages.dev/articles/train-manners/)：民鐵協 2025 年度調查，乘客最在意咳嗽不遮掩、坐姿與堵在車門附近。（YU・華人在日本）
 - [日本小學的營養午餐從飯糰開始，現在連費用都變了](https://mata-japan.pages.dev/articles/school-lunch/)：完全給食是主食加牛乳加配菜，2026 年 4 月起公立小學有國家補助基準額每月 5,200 日圓。（AYAKA・生活情報）
-- [2027 福袋已經開跑，星巴克的抽選 11 月 15 日就截止了](https://mata-japan.pages.dev/articles/fukubukuro-2027/)：百貨線上受理到 12 月 25 日或 1 月 31 日，無印良品福缶官方尚未公布。（AYAKA・期間活動）
+- [2027 日本福袋，星巴克 12 月 2 日前結帳，麥當勞、KALDI 還能抽](https://mata-japan.pages.dev/articles/fukubukuro-2027/)：星巴克 9,500 日圓的福袋，當選的人要在 12 月 2 日 23:59 前完成付款。麥當勞抽選到 12 月 9 日、KALDI 到 12 月 8 日，三越伊勢丹 12 月還有三個發售日，其他百貨也陸續有新一批福袋開賣。（AYAKA・吃與買）
 - [在日本想吃台灣早餐，假日要搭電車去找那一碗鹹豆漿](https://mata-japan.pages.dev/articles/taiwan-breakfast/)：五反田與飯田橋有專門店，押上 11 月 20 日起有期間限定蛋餅，在家也能用豆漿和醋打底自己做。（AYAKA・吃與買）
 - [在日本遊戲公司上班的一天，九點五十分到辦公室，七點零七分離開](https://mata-japan.pages.dev/articles/game-industry/)：企劃才是日本遊戲業的設計職，開發者調查工時通常期 44.40 小時、繁忙期 52.53 小時。（YU・工作）
 - [月給 30 萬日圓，薪資單上被扣掉的 6 萬多去了哪裡](https://mata-japan.pages.dev/articles/take-home-pay/)：東京、40 歲未滿、獨身試算，社保加稅金扣 62,950 日圓，實領約 237,050 日圓。（腸鍋・工作）
@@ -95,9 +95,6 @@
 - [在東京養狗，出門散步前有三張紙要辦](https://mata-japan.pages.dev/articles/tokyo-dog-rules/)：登録、狂犬病注射、鑑札與注射済票，東京都的官方規矩一次看完，電車籠子的尺寸也一起。（YU・生活情報）
 - [よみうりランド的燈飾開到明年 4 月，聖誕節過完再去也來得及](https://mata-japan.pages.dev/articles/yomiuriland-jewellumination/)：ジュエルミネーション 2026 從 10 月 29 日到 2027 年 4 月 4 日，今年多了綠色的寶石色，噴水秀照樣是主角。（AYAKA・期間活動）
 
-- [月租 8 萬的房子，簽約前要準備的錢超過 40 萬](https://mata-japan.pages.dev/articles/rent-initial-costs/)：敷金、礼金、仲介費一筆一筆拆開算，哪些退得回來、哪些有上限，簽名前對著估價單看。（YU・住）
-- [在東京養狗，出門散步前有三件事要辦](https://mata-japan.pages.dev/articles/tokyo-dog-rules/)：登録、狂犬病注射、鑑札與注射済票，東京都的官方規矩一次看完，電車籠子的尺寸也一起。（YU・生活情報）
-- [よみうりランド的燈飾開到明年 4 月，聖誕節過完再去也來得及](https://mata-japan.pages.dev/articles/yomiuriland-jewellumination/)：ジュエルミネーション 2026 從 10 月 29 日到 2027 年 4 月 4 日，今年多了綠色的寶石色，噴水秀照樣是主角。（AYAKA・期間活動）
 
 - [年末調整做完還沒結束，明年 2 月可能要自己申告的人](https://mata-japan.pages.dev/articles/kakutei-shinkoku-2026/)：令和 8 年分的確定申告是 2027 年 2 月 16 日到 3 月 15 日，基礎控除最高拉到 104 萬日圓，醫療費和第一年的房貸控除都得自己來。（YU・工作）
 - [六本木欅坂的藍白燈海亮到聖誕節，下班順路就能看](https://mata-japan.pages.dev/articles/roppongi-keyakizaka-2026/)：ROPPONGI HILLS CHRISTMAS 2026 到 12 月 25 日，約 400 公尺的欅坂掛了約 97 萬顆 LED，17 點到 22 點，免費。（AYAKA・期間活動）
@@ -105,7 +102,7 @@
 
 - [住在日本的外國人來到 428 萬人，台灣人排在第 10 名](https://mata-japan.pages.dev/articles/foreign-residents-2026/)：入管廳 2026 年 10 月公布的最新數字是 428 萬人，光是東京就有 82 萬，台灣人 73,628 人裡最多的是永住者。（YU・華人在日本）
 - [保育園那本入園手冊，華人爸媽最容易看漏的幾頁](https://mata-japan.pages.dev/articles/hoikuen-rules-parents/)：園方原則上不代為給藥、37.5 度不一定就要接孩子回家，每間園的規矩還都不太一樣，手冊要逐頁對自己家的那一本。（YU・生活情報）
-- [大井競馬場的燈飾只開沒有賽馬的日子，聖誕節那週還整段休息](https://mata-japan.pages.dev/articles/tokyo-mega-illumi-2026/)：東京メガイルミ到 2027 年 1 月 10 日，16 點半開到 21 點，從北門進場，100 公尺的光之隧道和噴水秀都在場內。（AYAKA・期間活動）
+- [東京メガイルミ迎來最後一季，大井競馬場聖誕節期間休業](https://mata-japan.pages.dev/articles/tokyo-mega-illumi-2026/)：東京メガイルミ到 2027 年 1 月 10 日，2026-2027 是最後一季，16 點半開到 21 點，從北門進場，100 公尺的光之隧道和噴水秀都在場內。（AYAKA・期間活動）
 
 - [金屬混進一般垃圾被當場糾正，新宿的分類表其實寫得很細](https://mata-japan.pages.dev/articles/gomi-bunbetsu-rules/)：新宿區的燃やすごみ一週收兩次，金屬、陶器、玻璃卻要等到一個月只有兩次的那一天，丟錯日子的人很容易在集積所被攔下來。（YU・生活情報）
 - [在日本怕講錯話乾脆自己剪頭髮的人](https://mata-japan.pages.dev/articles/self-haircut-japan/)：怕跟設計師溝通出包，索性電剪買回家，省下的不只是錢，還有坐在椅子上比手畫腳的那十幾分鐘。（YU・生活情報）
@@ -125,6 +122,9 @@
 
 - [收到不在票怎麼辦？日本三大宅配的保管期限與置き配設定](https://mata-japan.pages.dev/articles/takuhaibin-okiha/)：ヤマト保管 7 天、佐川 8 天、日本郵便 7 天，包裹依約放到指定地點就算送達，之後不見了原則上不賠。（YU・生活情報）
 - [給料日那天晚上，一個人吃點好的也不用花大錢](https://mata-japan.pages.dev/articles/kyuryobi-solo-night/)：25 日是最常見的發薪日，便利店含稅 400 日圓上下的甜點、一個人一台烤爐的燒肉，都是下班就能去的地方。（AYAKA・吃與買）
+
+- [年末調整做完了，確定申告還要自己跑一趟嗎](https://mata-japan.pages.dev/articles/nenmatsu-chosei-vs-kakutei-shinkoku/)：2026 年分所得的確定申告，原則上是 2027 年 2 月 16 日到 3 月 15 日。公司 12 月做的年末調整，主要是精算薪資所得的稅，副業、醫療費、故鄉納稅這些要自己申告。（YU・工作）
+
 
 ## 聯絡
 
