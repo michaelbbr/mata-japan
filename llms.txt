@@ -43,8 +43,8 @@
 - [日本高麗菜炒不對味，它本來就是切絲生吃的菜](https://mata-japan.pages.dev/articles/cabbage/)：要炒挑冬天的寒玉系，春菜改切絲生吃。（YU・生活情報）
 - [第一次去銭湯，毛巾別帶進池子裡](https://mata-japan.pages.dev/articles/sento/)：銭湯規矩不多，牆上都寫著，照著做就不尷尬。（AYAKA・週末去哪）
 - [超市半額貼紙怎麼讀，五百圓引最容易看錯](https://mata-japan.pages.dev/articles/mikiri/)：半額、三割引、五百圓引，看錯一個差很多。（AYAKA・吃與買）
-- [故鄉納稅拖到年底才弄，12 月 31 日沒付清就變明年的額度](https://mata-japan.pages.dev/articles/furusato-nozei/)：2026 年的額度只認 12 月 31 日前付清的捐款，ワンストップ特例申請書隔年 1 月 10 日必著。（YU・生活情報）
-- [舊家具想趕在年內丟掉，粗大垃圾 12 月就要約了](https://mata-japan.pages.dev/articles/sodai-gomi/)：受付中心 12 月 29 日到 1 月 3 日休息，年內收件的名額 12 月就很滿。（YU・住）
+- [故鄉納稅拖到年底才弄，12 月 31 日沒付清就變明年的額度](https://mata-japan.pages.dev/articles/furusato-nozei/)：ワンストップ特例不用跑確定申告，申請書要在隔年 1 月 10 日前寄到。2027 年的 1 月 10 日剛好是星期天，紙本跟線上的算法不一樣。（YU・生活情報）
+- [舊家具想趕在年內丟掉，粗大垃圾 12 月就要約了](https://mata-japan.pages.dev/articles/sodai-gomi/)：受付中心 12 月 29 日起休息，年末的預約通常很集中，熱門時段很快額滿。（YU・住）
 - [2026 東京・首都圈冬季活動總整理：聖誕市集、燈飾和期間限定，一頁先看日期](https://mata-japan.pages.dev/articles/winter-events-2026/)：首都圈冬季限定活動彙整，聖誕市集、燈飾、福袋，照結束日期排序。（AYAKA・期間活動）
 - [目黑川的冬之櫻 12 月 4 日點燈，兩岸 2.2 公里都是粉紅色的](https://mata-japan.pages.dev/articles/megurogawa-lights/)：目黒川みんなのイルミネーション2026，59 天、約 41 萬球，電力來自回收食用油製成的生質柴油。（AYAKA・期間活動）
 
@@ -124,6 +124,9 @@
 - [給料日那天晚上，一個人吃點好的也不用花大錢](https://mata-japan.pages.dev/articles/kyuryobi-solo-night/)：25 日是最常見的發薪日，便利店含稅 400 日圓上下的甜點、一個人一台烤爐的燒肉，都是下班就能去的地方。（AYAKA・吃與買）
 
 - [年末調整做完了，確定申告還要自己跑一趟嗎](https://mata-japan.pages.dev/articles/nenmatsu-chosei-vs-kakutei-shinkoku/)：2026 年分所得的確定申告，原則上是 2027 年 2 月 16 日到 3 月 15 日。公司 12 月做的年末調整，主要是精算薪資所得的稅，副業、醫療費、故鄉納稅這些要自己申告。（YU・工作）
+
+
+- [在日本住久了才知道，這幾件事不能做](https://mata-japan.pages.dev/articles/japan-resident-taboo-list/)：電車、垃圾、溫泉、居酒屋，六件住在日本才會碰到的事，知道就不用當場學。（YU・華人在日本）
 
 
 ## 聯絡
