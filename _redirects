@@ -1,5 +1,3 @@
-# 2026-12-03 GA4/GSC：GSC HTML 驗證檔必須以原網址回 200（Pages 預設會把 .html 308 轉往無副檔名網址，GSC 不接受轉址驗證），故以 200 改寫規則鎖住。
-/googleffead38afe569674.html /googleffead38afe569674.html 200
 # 2026-11-21 清理：當晚三批改版誤推到 repo 的 site/ 子目錄，該副本路徑一律 301 回根目錄對應頁。
 /site / 301
 /site/* /:splat 301
