@@ -118,7 +118,7 @@
 
 - [從語言學校到日本正職，換工作簽證看的是學歷或職歷](https://mata-japan.pages.dev/articles/language-school-to-career-japan/)：語校的畢業證明本身不夠換工作簽證，多數人要先拿到大學學位或專門士，再把在留資格從留學換成工作簽證（技術・人文知識・國際業務）；畢業後找不到工作，符合條件的人還有一年的就職活動簽證可以接。（YU・華人在日本）
 - [東京租一間 2LDK，12 萬跟 42 萬的差別不只是地段](https://mata-japan.pages.dev/articles/tokyo-2ldk-rent-guide/)：23 區 2LDK 中位數 21.6 萬日圓，足立區 12.5 萬、港區 42 萬，二子玉川 28.2 萬，如果兩人月花 35 到 40 萬而且包含房租，房租就佔七到八成，簽約前初期費用還要再準備 4 到 6 個月。（YU・住）
-- [便利商店的聖誕蛋糕，セブンの早割只到 11 月 30 日晚上](https://mata-japan.pages.dev/articles/christmas-cake-2026-convenience/)：セブン 7NOW 預約 10% 折扣到 11 月 30 日 23 點 59 分，ファミマ 400 日圓折扣到 12 月 1 日早上 9 點，ローソン門市 200 日圓折扣到 12 月 1 日傍晚 6 點，取貨是 12 月 19 日到 25 日，ファミマ從 12 月 20 日開始。（AYAKA・吃與買）
+- [便利商店的聖誕蛋糕，早割結束了，現在還能省的只剩兩種](https://mata-japan.pages.dev/articles/christmas-cake-2026-convenience/)：ローソン應用程式預約 300 日圓折扣按商品分，19 款到 12 月 8 日、7 款到 12 月 13 日，ファミマ線上預約指定 5 款還有 300 日圓份點數，取貨是 12 月 19 日到 25 日。（AYAKA・吃與買）
 
 - [收到不在票怎麼辦？日本三大宅配的保管期限與置き配設定](https://mata-japan.pages.dev/articles/takuhaibin-okiha/)：ヤマト保管 7 天、佐川 8 天、日本郵便 7 天，包裹依約放到指定地點就算送達，之後不見了原則上不賠。（YU・生活情報）
 - [給料日那天晚上，一個人吃點好的也不用花大錢](https://mata-japan.pages.dev/articles/kyuryobi-solo-night/)：25 日是最常見的發薪日，便利店含稅 400 日圓上下的甜點、一個人一台烤爐的燒肉，都是下班就能去的地方。（AYAKA・吃與買）
@@ -145,6 +145,11 @@
 - [在公園講中文，到底要不要小聲一點](https://mata-japan.pages.dev/articles/bilingual-parenting-japan/)：一支華人家庭短片當起點，對照三種語言做法、華文學校與公立學校的支援。（YU・華人在日本）
 - [一個人在東京住，日子是怎麼過起來的](https://mata-japan.pages.dev/articles/solo-woman-day-tokyo/)：一段 2026 年 5 月的頻道數據當起點，對照東京一個人過日子能用的店家服務與一人份選擇。（YU・生活情報）
 - [2027 明治神宮初詣，什麼時間去比較不擠？](https://mata-japan.pages.dev/articles/hatsumode-meiji-jingu-2027/)：2027 年的時間表還沒公布，用上一次初詣（2026 年初）的安排把元旦的行程想好，出門前再等官網更新。（AYAKA・週末去哪）
+
+- [住久了，身體學會了日本](https://mata-japan.pages.dev/articles/living-in-japan-changes-you/)：從丟垃圾、搭電車到冬天怎麼過，住下來之後，不知不覺被改掉的小事。（YU・華人在日本）
+- [下班順路去六本木看一場會飄泡泡的聖誕燈飾](https://mata-japan.pages.dev/articles/tokyo-midtown-christmas-2026/)：點燈從傍晚五點開始，免費入場，泡泡只飄到 12 月 20 日。（AYAKA・期間活動）
+- [2026 年末ジャンボ，第一次買之前要搞懂的幾件事](https://mata-japan.pages.dev/articles/nenmatsu-jumbo-2026/)：12 月 25 日截止販售，12 月 31 日開獎。一張 300 日圓，連番跟バラ差在哪裡，網路買不買得到，中了又要去哪裡領，這篇一次整理好。。（YU・生活情報）
+
 
 ## 聯絡
 
