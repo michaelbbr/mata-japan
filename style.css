@@ -94,3 +94,6 @@
 .chief h2{margin:2px 0 5px;font-size:13px;font-weight:600;color:#777}
 .chief p{position:relative;margin:0;background:var(--surface);color:#333;padding:12px 16px;border-radius:4px 14px 14px 14px}
 .chief p::before{content:"";position:absolute;left:-7px;top:12px;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-right:8px solid var(--surface)}
+.reading table{border-collapse:collapse;width:100%;margin:18px 0;font-size:15px}
+.reading th,.reading td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.reading th{background:var(--surface)}
