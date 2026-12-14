@@ -52,7 +52,7 @@
 - [年末調整表格收到先別急著交，這幾項填錯會很麻煩](https://mata-japan.pages.dev/articles/nenmatsu-chosei/)：令和 8 年分基礎控除 62 萬到 104 萬日圓，副業看所得不看營收，醫療費控除要自己確定申告。（YU・工作）
 - [通勤電車上沒人講話，規矩都寫在大家的動作裡](https://mata-japan.pages.dev/articles/train-manners/)：民鐵協 2025 年度調查，乘客最在意咳嗽不遮掩、坐姿與堵在車門附近。（YU・華人在日本）
 - [日本小學的營養午餐從飯糰開始，現在連費用都變了](https://mata-japan.pages.dev/articles/school-lunch/)：完全給食是主食加牛乳加配菜，2026 年 4 月起公立小學有國家補助基準額每月 5,200 日圓。（AYAKA・生活情報）
-- [2027 日本福袋，星巴克付款期限已過，麥當勞、KALDI 還能抽](https://mata-japan.pages.dev/articles/fukubukuro-2027/)：星巴克 9,500 日圓的福袋，當選者的付款期限 12 月 2 日 23:59 已經過了，沒付的當選資格失效。麥當勞抽選到 12 月 9 日、KALDI 到 12 月 8 日，三越伊勢丹 12 月還有發售日，其他百貨也陸續有新一批福袋開賣。（AYAKA・吃與買）
+- [2027 福袋預約期限整理，3COINS 到 21 日中午，MOS 到 24 日深夜](https://mata-japan.pages.dev/articles/fukubukuro-2027/)：麥當勞抽選已截止，結果 12 月 16 日下午 2 點在 App 公布。3COINS 蠟筆小新、MOS、Doutor 與百貨線上福袋還在受理期內，期限和庫存要分開看。（AYAKA・吃與買）
 - [在日本想吃台灣早餐，假日要搭電車去找那一碗鹹豆漿](https://mata-japan.pages.dev/articles/taiwan-breakfast/)：五反田與飯田橋有專門店，押上 11 月 20 日起有期間限定蛋餅，在家也能用豆漿和醋打底自己做。（AYAKA・吃與買）
 - [在日本遊戲公司上班的一天，九點五十分到辦公室，七點零七分離開](https://mata-japan.pages.dev/articles/game-industry/)：企劃才是日本遊戲業的設計職，開發者調查工時通常期 44.40 小時、繁忙期 52.53 小時。（YU・工作）
 - [月給 30 萬日圓，薪資單上被扣掉的 6 萬多去了哪裡](https://mata-japan.pages.dev/articles/take-home-pay/)：東京、40 歲未滿、獨身試算，社保加稅金扣 62,950 日圓，實領約 237,050 日圓。（腸鍋・工作）
@@ -173,6 +173,9 @@
 
 - [今年忘年會會費抓 5,000 日圓，僅 56.5% 受訪企業打算辦忘年會或新年會](https://mata-japan.pages.dev/articles/bonenkai-2026/)：東京商工リサーチ調查 5,052 家企業，忘年會或新年會實施率連續兩年下降。ぐるなび調查裡，願意付的金額中心落在 4,500 至未滿 5,000 日圓。（腸鍋・吃與買）
 
+
+- [年末大掃除清出的垃圾，12 月 15 日就該約粗大回收了](https://mata-japan.pages.dev/articles/osoji-nenmatsu-gomi/)：新宿區資源與垃圾 12 月 31 日至 1 月 3 日停收，粗大垃圾電話申込 12 月 29 日起休止。家電四品區裡不收，丟之前要分開處理。（YU・生活情報）
+- [冬天浴缸水冷了按追い焚き，湯溫 41 度以下泡 10 分鐘以內](https://mata-japan.pages.dev/articles/oidaki-winter-bath/)：追い焚き把浴槽的水抽回去加熱，水量不變。足し湯補水量，高溫差し湯加高溫熱水提溫。給湯專用機沒有追い焚き，租屋看房要確認。（YU・住）
 
 ## 聯絡
 
