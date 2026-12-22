@@ -289,3 +289,8 @@
 
 - 第 103 回箱根駅伝 1 月 2 日和 3 日早上 8 點開跑，21 隊跑 217.1 公里：箱根駅伝公式サイト 観戦案内（https://hakone-ekiden.jp/spectators）；關東學生陸上競技連盟 第 103 回大會要項（https://kgrr.org/）；AMA 素材：箱根駅伝現場觀戰經驗未記錄，本文未主張去過現場，2026-12-21 查證。
 - 第 77 回紅白歌合戦 12 月 31 日晚上 7 點 20 分開唱，曲目已經公布：音樂 Natalie 紅白歌合戦曲目発表（https://natalie.mu/music/news/703591）；ORICON NEWS 第 77 回紅白出演者與曲目（https://www.oricon.co.jp/special/76762/?anc=284）；AMA 素材：紅白觀看經驗未記錄，本文未主張特定年份看過，2026-12-21 查證。
+
+## 2026-12-23 上站（新文 2 篇）
+
+- 冬コミ C109 連開三天 12 月 29 日到 31 日，手環先買好再去有明：コミックマーケット公式サイト（https://www.comiket.co.jp/）；C109 入場與票券（コミックマーケット準備会）（https://www.comiket.co.jp/info-a/TAFO/C109TAFO/ticket.html）；C109 cosplay 參加者資訊（コミックマーケット準備会）（https://www.comiket.co.jp/info-a/TAFO/C109TAFO/cosplay.html）；C109 題材配置（コミックマーケット準備会）（https://www.comiket.co.jp/）；AMA 素材：コミケ參加經驗未記錄，本文未主張親身參加過，未編排隊或購買經驗，2026-12-22 查證。
+- 第 72 回東京大賞典 12 月 29 日大井競馬場，3 點 40 分發走：東京大賞典當日（12/29）案內（TCK 公式）（https://www.tokyocitykeiba.com/news/74416/）；東京大賞典 2026 賽事介紹（NAR ダートグレード競走特設サイト）（https://www.keiba.go.jp/dirtgraderace/2026/1229_tokyodaishoten/introduction.html）；第 72 回東京大賞典競走條件（TCK Horsemen's Information）（https://www.tokyocitykeiba.com/special_page/daishoten_2026/pdf/horsemens_information.pdf）；AMA 素材：2026-11-18 題「第一次去日本的競馬場」，Yu 回答（2026-11-18）：「剛出站不知道路，跟著一個看起來就是去賭馬的大叔走，結果還真的走到了。不是很懂就亂買，結果輸了1萬。現場意外的年輕男女蠻多的。」本文照原話範圍使用，未延伸其他競馬經驗，2026-12-22 查證。
