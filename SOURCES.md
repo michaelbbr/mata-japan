@@ -314,3 +314,8 @@
 
 - 成年早就改成 18 歲，2027 年多數典禮還是辦給 20 歲那一屆：新宿區「はたちのつどい」公告（https://www.city.shinjuku.lg.jp/content/000467465.pdf）；令和 9 年「二十歳の市民を祝うつどい」記者發表（https://www.city.yokohama.lg.jp/mayor/kishakaiken/kaikenyoshi/2026/20261203.html）；橫濱市「二十歳の市民を祝うつどい」參加案內頁：事前申込期間 2026 年 12 月 3 日到 2027 年 1 月 7 日，案內狀內附登入編號與密碼，登録後以 QR Code 入場並建議先截圖或列印，第 1 場 10:30 到 11:15、第 2 場 14:30 到 15:15，2026 年 10 月 28 日以後轉入者不寄案內狀、改當日窗口持身分證明文件辦理（2026-12-27 經兩家媒體引橫濱市官方案內頁交叉核對）；成人の日記念行事（https://www.city.nagoya.jp/kodomo/wakamono/1017167/1017169.html），2026-12-27 查證。
 - 七草粥是 1 月 7 日早上吃，2027 年是星期四，上班日：行事と食文化（https://www.maff.go.jp/j/keikaku/syokubunka/culture/pdf/08_gyoji.pdf）；いろいろな年中行事（https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_7-20.pdf），2026-12-27 查證。
+
+## 2026-12-28 上站（新文 2 篇）
+
+- 正月飾り關東 1 月 7 日就拿下，關西留到 15 日也沒關係：正月飾りはいつ外す？松の内は関東1月7日・関西1月15日（https://www.kurashi-manner.jp/new-year/shogatsu-kazari-until-when.html）；どんど焼き（左義長）はいつ、何を持っていくか、燃やせない物と2027年の日程（https://nagidoki.com/ja/practice/dondo-yaki/），2026-12-28 查證。
+- 2027 年的恵方是北北西，恵方巻預約已經開跑了：2027年の恵方は北北西 まるっと開運！恵方巻（https://www.sej.co.jp/products/ehomaki.html），2026-12-28 查證。
