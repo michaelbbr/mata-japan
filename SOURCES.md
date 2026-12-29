@@ -319,3 +319,8 @@
 
 - 正月飾り關東 1 月 7 日就拿下，關西留到 15 日也沒關係：正月飾りはいつ外す？松の内は関東1月7日・関西1月15日（https://www.kurashi-manner.jp/new-year/shogatsu-kazari-until-when.html）；どんど焼き（左義長）はいつ、何を持っていくか、燃やせない物と2027年の日程（https://nagidoki.com/ja/practice/dondo-yaki/），2026-12-28 查證。
 - 2027 年的恵方是北北西，恵方巻預約已經開跑了：2027年の恵方は北北西 まるっと開運！恵方巻（https://www.sej.co.jp/products/ehomaki.html），2026-12-28 查證。
+
+## 2026-12-29 上站（新文 2 篇）
+
+- 2027 年花粉季 2 月上旬就開始，關東量少也不代表能鬆口氣：2027年春の花粉飛散予測 暖冬で飛散開始早まる所 九州から近畿は昨春の1.5倍も（https://tenki.jp/forecaster/gureweather/2026/12/02/41515.html）；2027年 春の花粉飛散予測（https://tenki.jp/pollen/expectation/）；花粉症環境保健マニュアル 2022（https://www.env.go.jp/content/900406385.pdf），2026-12-29 查證。
+- 伊勢丹新宿巧克力展 1 月 14 日開跑，會期分成三段不要跑錯週：サロン・デュ・ショコラ 2027 開催（https://prtimes.jp/main/html/rd/p/000003140.000008372.html）；サロン・デュ・ショコラ 2027 公式特設頁（https://www.mistore.jp/s/seamless/feature/foods_f3/salon_du_chocolat_f），2026-12-29 查證。
