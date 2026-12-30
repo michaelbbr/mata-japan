@@ -324,3 +324,8 @@
 
 - 2027 年花粉季 2 月上旬就開始，關東量少也不代表能鬆口氣：2027年春の花粉飛散予測 暖冬で飛散開始早まる所 九州から近畿は昨春の1.5倍も（https://tenki.jp/forecaster/gureweather/2026/12/02/41515.html）；2027年 春の花粉飛散予測（https://tenki.jp/pollen/expectation/）；花粉症環境保健マニュアル 2022（https://www.env.go.jp/content/900406385.pdf），2026-12-29 查證。
 - 伊勢丹新宿巧克力展 1 月 14 日開跑，會期分成三段不要跑錯週：サロン・デュ・ショコラ 2027 開催（https://prtimes.jp/main/html/rd/p/000003140.000008372.html）；サロン・デュ・ショコラ 2027 公式特設頁（https://www.mistore.jp/s/seamless/feature/foods_f3/salon_du_chocolat_f），2026-12-29 查證。
+
+## 2026-12-31 上站（新文 2 篇）
+
+- 令和8年分的源泉徴収票最晚2027年2月1日交付，拿到要對的欄位在這裡：No.7411「給与所得の源泉徴収票」の提出範囲と提出枚数等（https://www.nta.go.jp/taxes/shiraberu/taxanswer/hotei/7411.htm）；申告と納税（https://www.nta.go.jp/publication/pamph/koho/kurashi/html/06_1.htm）；F5-4 源泉徴収票不交付の届出手続（https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/hotei/23100017.htm），2026-12-30 查證。
+- 2027年東京消防出初式1月6日在有明，會場換了，沒抽到籤改去展示會場：令和9年東京消防出初式（https://www.tfd.metro.tokyo.lg.jp/inf/dezome/index.html），2026-12-30 查證。
