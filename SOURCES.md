@@ -329,3 +329,8 @@
 
 - 令和8年分的源泉徴収票最晚2027年2月1日交付，拿到要對的欄位在這裡：No.7411「給与所得の源泉徴収票」の提出範囲と提出枚数等（https://www.nta.go.jp/taxes/shiraberu/taxanswer/hotei/7411.htm）；申告と納税（https://www.nta.go.jp/publication/pamph/koho/kurashi/html/06_1.htm）；F5-4 源泉徴収票不交付の届出手続（https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/hotei/23100017.htm），2026-12-30 查證。
 - 2027年東京消防出初式1月6日在有明，會場換了，沒抽到籤改去展示會場：令和9年東京消防出初式（https://www.tfd.metro.tokyo.lg.jp/inf/dezome/index.html），2026-12-30 查證。
+
+## 2027-01-01 上站（新文 2 篇）
+
+- 共通テスト1月16日開考，手機放口袋也算作弊，今年規則變嚴了：令和9年度試験（https://www.dnc.ac.jp/kyotsu/shiken_jouhou/r9/）；令和9年度受験上の注意（https://www.dnc.ac.jp/albums/abm.php?d=753&f=abm00017931.pdf）；令和9年度大學入學共通テスト Q&A（https://www.dnc.ac.jp/kyotsu/faq.html），2026-12-31 查證。
+- ワンストップ申請1月10日遇星期日，郵寄期限先看寄附自治體：ふるさと納税のしくみ，稅金的控除について（https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/deduction.html）；都留市ふるさと納税ワンストップ特例案内（https://www.city.tsuru.yamanashi.jp/shigai/furusatonozei/1714.html）；2026年大納会、2027年大発会（https://www.jpx.co.jp/corporate/learning/seminar-events/d13/20261230-01.html）；七福神巡り 2027 年行程整理（https://nagidoki.com/ja/practice/shichifukujin/）；マグロ初競り速報 2027（https://www.chinanago.jp/live/maguro-hatsuseri/）；東京オートサロン2027（https://www.city.chiba.jp/keizainosei/keizai/kanko/tokyoautosalon2027.html），2026-12-31 查證。
